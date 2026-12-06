@@ -3,11 +3,25 @@
   <h1>👋 Hi, I’m Miguel Magalhães</h1>
 
   <p>
+    <a href="https://www.miguelangelodiasmagalhaes.online/">
+      <img
+        src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3500&pause=1600&color=36BCF7&center=true&vCenter=true&width=780&height=55&lines=IT+Service+Desk+Analyst+at+MysticInvest;Supporting+corporate+IT+and+cruise+operations;Connecting+systems%2C+networks+and+software;Learning%2C+building+and+improving+every+day"
+        alt="IT Service Desk Analyst at MysticInvest, supporting corporate IT and cruise operations"
+      />
+    </a>
+  </p>
+
+  <p>
     <strong>Computer Engineering Graduate · Cybersecurity Master’s Student</strong>
   </p>
 
   <p>
     <strong>IT Support · Systems Administration · Networking · Software Development · Cybersecurity</strong>
+  </p>
+
+  <p>
+    💼 <strong>IT Service Desk Analyst at MysticInvest Holding S.A.</strong><br>
+    Supporting corporate offices and cruise vessels through practical IT operations, endpoint management and network troubleshooting.
   </p>
 
   <p>
@@ -33,8 +47,11 @@
 - 👋 Hi, I’m **Miguel Magalhães**.
 - 🎓 I’m a **Computer Engineering graduate** from ISPGAYA, with additional technical education in **Computer Networks and Systems**.
 - 🔐 I’m currently pursuing a **Master’s Degree in Cybersecurity and Computer Systems Auditing** at ISPGAYA.
+- 💼 I currently work as an **IT Service Desk Analyst at MysticInvest Holding S.A.**, providing on-site and remote IT support across corporate offices and cruise vessels.
 - 🧰 My practical experience covers **IT support, Windows systems, Active Directory, networking, databases and software development**.
+- 🛠️ My current work includes **endpoint deployment, software distribution, patch management, IT asset inventory, Microsoft 365, Microsoft Intune and user access management**.
 - 🌐 I have worked with **TCP/IP, DNS, DHCP, VPNs, VLANs, Wireshark and Snort** in professional, academic and laboratory contexts.
+- 🚢 I participate in **on-call support for the cruise fleet’s IT and network infrastructure**, responding to incidents, performing initial diagnostics and coordinating resolution or escalation.
 - 💻 I develop practical solutions using technologies such as **Python, JavaScript, TypeScript, PHP, React and SQL**.
 - 🏛️ I am a **Full Member (First Year) of the Portuguese Engineers Association**, in Computer Engineering.
 - 👀 I’m especially interested in **technology, IT operations, networking and cybersecurity**.
@@ -49,9 +66,34 @@ I combine a software-development background with hands-on experience supporting 
 
 My current focus is on opportunities in **IT Support, IT Operations, Systems Administration, Network Engineering, Cybersecurity and Software Development**.
 
+In my current role at **MysticInvest Holding S.A.**, I apply these interests across corporate and cruise operations, supporting endpoints, identities, connectivity and day-to-day service continuity. Alongside my professional responsibilities, I continue developing my knowledge of cybersecurity and exploring how software and automation can improve IT operations.
+
 ---
 
 ## 💼 Experience highlights
+
+### 🚢 Current role — MysticInvest Holding S.A.
+
+**IT Service Desk Analyst**  
+**October 2026–Present · Full-time · Porto, Portugal · On-site**
+
+Provide on-site and remote IT support across corporate offices and cruise vessels, covering endpoints, identity and access management, business applications and network infrastructure.
+
+- Manage incidents and service requests through **ManageEngine ServiceDesk Plus**, documenting diagnostics, interventions and resolutions.
+- Prepare and deploy Windows workstations using **ManageEngine OS Deployer and Endpoint Central**, including application installation, configuration and handover checks.
+- Distribute software, apply updates and security patches, and maintain hardware and software inventories through **Endpoint Central**.
+- Create and maintain **Active Directory** accounts, groups and organisational units; configure email aliases and permissions; and support **Microsoft 365** synchronisation and licensing.
+- Enrol and configure Android devices in **Microsoft Intune**, manage application assignments and monitor deployment and compliance.
+- Diagnose Windows, domain authentication and connectivity issues, providing remote assistance and validating restored access.
+- Troubleshoot **TCP/IP, DNS, DHCP and Wi-Fi** connectivity using **Ubiquiti UniFi Network, Peplink InControl 2** and remote diagnostic tools.
+- Support **WAN and VPN/IPsec** diagnostics and configuration changes involving **Peplink and FortiGate**, in coordination with the team.
+- Configure endpoint security controls, including **BitLocker, Group Policy, FortiClient VPN** and temporary peripheral access permissions.
+- Install **PHC ERP** and configure its **ODBC connection**.
+- Assist with virtual machine operations in **Proxmox VE**, and support printers, peripherals and corporate mobile services.
+- Participate in **on-call support for the cruise fleet’s IT and network infrastructure**, responding to incidents, performing initial diagnostics and coordinating resolution or escalation.
+- Coordinate equipment delivery and supplier interventions, maintain technical procedures and confirm resolution with users.
+
+### Previous experience
 
 - **IT Technician — NewCoffee:** first-line support across departments and locations; Windows devices; Active Directory; user accounts and permissions; VPN, DHCP and connectivity troubleshooting; business applications; IT assets; and internal web platforms.
 - **Freelance Web Developer — Clínica Dr. Luís Couto:** development and deployment of a full-stack appointment-booking platform using React, TypeScript, Supabase and REST APIs.
@@ -197,6 +239,31 @@ My current focus is on opportunities in **IT Support, IT Operations, Systems Adm
 
 ---
 
+### 🛠️ Enterprise IT Operations & Endpoint Management
+
+<br>
+
+![ServiceDesk Plus](https://img.shields.io/badge/ManageEngine-ServiceDesk%20Plus-168A45?style=flat)
+![Endpoint Central](https://img.shields.io/badge/ManageEngine-Endpoint%20Central-168A45?style=flat)
+![OS Deployer](https://img.shields.io/badge/ManageEngine-OS%20Deployer-168A45?style=flat)
+![Microsoft Intune](https://img.shields.io/badge/Microsoft-Intune-0078D4?style=flat)
+![Group Policy](https://img.shields.io/badge/Windows-Group%20Policy-0078D4?style=flat)
+![BitLocker](https://img.shields.io/badge/Windows-BitLocker-0078D4?style=flat)
+![FortiClient](https://img.shields.io/badge/Fortinet-FortiClient-EE3124?style=flat)
+![FortiGate](https://img.shields.io/badge/Fortinet-FortiGate-EE3124?style=flat)
+![UniFi Network](https://img.shields.io/badge/Ubiquiti-UniFi%20Network-0559C9?style=flat)
+![Peplink InControl 2](https://img.shields.io/badge/Peplink-InControl%202-ED9C00?style=flat)
+![Proxmox VE](https://img.shields.io/badge/Proxmox-VE-E57000?style=flat)
+![PHC](https://img.shields.io/badge/PHC-Installation%20%26%20ODBC-334155?style=flat)
+
+<br>
+
+Incident Management · Remote Support · Endpoint Deployment · Software Distribution  
+Patch Management · IT Asset Management · Identity & Access Management  
+Wi-Fi Troubleshooting · WAN Connectivity · VPN/IPsec Support · Technical Documentation
+
+---
+
 </div>
 
 ---
@@ -219,8 +286,25 @@ My current focus is on opportunities in **IT Support, IT Operations, Systems Adm
 - AI Fundamentals — Cisco Networking Academy and IBM SkillsBuild
 - Computer Hardware Fundamentals — Cisco Networking Academy
 - Ongoing Master’s studies in Cybersecurity and Computer Systems Auditing
+- Continuing security training through **KnowBe4**, made available through MysticInvest Holding S.A., covering:
+  - **Security Awareness & Social Engineering:** phishing, fraud prevention, ransomware, physical security and incident reporting.
+  - **Secure IT Operations, Networks & Access Management:** help desk security, secure administration, privileged access, authentication, devices, Wi-Fi and maritime security awareness.
+  - **Data Protection, AI & Secure Development:** secure data handling, privacy, sensitive information, responsible AI use, frontend security and introductory API security.
+
+> KnowBe4 modules are presented as continuing training supported by individual course-completion certificates.
 
 More details and verification links are available on my [portfolio](https://www.miguelangelodiasmagalhaes.online/#certifications).
+
+---
+
+## 🌍 International collaboration & research
+
+- **COIL Portugal–Brazil:** collaboration between ISPGAYA and FATEC Ipiranga on network intrusion detection, virtualised laboratories, traffic analysis and machine-learning techniques.
+- **Erasmus+ BIP 2025:** international teamwork on the Clash of Eco educational sustainability game.
+- **Erasmus+ Games for Goals:** participation in an international educational board-game project in Nordhausen, Germany.
+- **Scientific communications:** co-authored work presented at ISPGAYA Congress 2025 on the environmental footprint of generative AI and the comparison of Angular and React, including frontend security.
+
+Further information about my contributions and the status of each research work is available on my [personal website](https://www.miguelangelodiasmagalhaes.online/#research).
 
 ---
 
